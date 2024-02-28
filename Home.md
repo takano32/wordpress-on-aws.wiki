@@ -1,3 +1,12 @@
-Welcome to the wordpress-on-aws wiki!
+# WordPress on AWS
 
-[[training]]
+
+## 方針
+
+## 参照アーキテクチャ
+
+
+## Fargate の利用
+
+## 制限事項や注意事項
+
