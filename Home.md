@@ -3,7 +3,7 @@
 ## 方針
 
 
-* 「参照アーキテクチャ」の構成を基本にFargateを利用するように変更
+* [参照アーキテクチャ](https://docs.aws.amazon.com/whitepapers/latest/best-practices-wordpress/reference-architecture.html) の構成を基本にFargateを利用するように変更
 
 * コードで構成を管理できるようにTerraformによる記述
 
