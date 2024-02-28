@@ -33,15 +33,15 @@
 
 ### 目標
 
-* 用意された開発用AWSアカウントで下記が実施できること
-  * [x] Wordpressの一般画面が表示されている
-    * `/wp-admin` ほか、投稿したページやコメントで確認しました
-  * [x] 管理画面でログインができ、記事を更新できる
-    * 投稿や編集のほか、テーマやプラグインの導入までチェック済みです
-    * ElastiCache for Memcached を利用するときにほぼ必須となるものは `Dockerfile` でインストール済みです
-      * [W3 Total Cache](https://wordpress.org/plugins/w3-total-cache/) プラグインの導入
-      * [ElastiCache ClusterClient](https://docs.aws.amazon.com/ja_jp/AmazonElastiCache/latest/mem-ug/Appendix.PHPAutoDiscoverySetup.html) の導入
-      * 各種キャッシュを ElastiCache に載せれることや ECS でのサービスを正常にできることを確認済みです
+意された開発用AWSアカウントで下記が実施できること
+* [x] Wordpressの一般画面が表示されている
+  * `/wp-admin` ほか、投稿したページやコメントで確認しました
+* [x] 管理画面でログインができ、記事を更新できる
+  * 投稿や編集のほか、テーマやプラグインの導入までチェック済みです
+  * ElastiCache for Memcached を利用するときにほぼ必須となるものは `Dockerfile` でインストール済みです
+    * [W3 Total Cache](https://wordpress.org/plugins/w3-total-cache/) プラグインの導入
+    * [ElastiCache ClusterClient](https://docs.aws.amazon.com/ja_jp/AmazonElastiCache/latest/mem-ug/Appendix.PHPAutoDiscoverySetup.html) の導入
+    * 各種キャッシュを ElastiCache に載せれることや ECS でのサービスを正常にできることを確認済みです
 
 
 ### 必須要件
