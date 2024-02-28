@@ -2,11 +2,12 @@
 
 ## 方針
 
-[参照アーキテクチャ](https://docs.aws.amazon.com/whitepapers/latest/best-practices-wordpress/reference-architecture.html)を再現してから、課題に合わせた修正をすることで成果物にすることを目指しました。
+
+[参照アーキテクチャ](#参照アーキテクチャ)を再現してから、課題に合わせた修正をすることで成果物にすることを目指しました。
 
 * コードで構成を管理できるようにTerraformによる記述
 
-* 後述の「参照アーキテクチャ」をTerraformで記述
+* 後述の[参照アーキテクチャ](#参照アーキテクチャ)をTerraformで記述
   * スケーラビリティや可用性を意識しFargateを利用するように変更
 
 * CloudFrontの利用
