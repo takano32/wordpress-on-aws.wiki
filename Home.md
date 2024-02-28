@@ -173,7 +173,7 @@ https://futurice.com/blog/terraform-recipe-wordpress-fargate
 Terraformで `site_domain`, `public_alb_domain `, `stage` の変数を変更すれば `dev`, `stg`, `prod` のように
 複数の環境をデプロイできるコードになっています。
 
-開発環境を同じアカウントで作成すると環境が混在してわかりにくなって説明のときに混乱しそうなのでデプロイしていません。
+開発環境を同じアカウントで作成すると環境が混在してわかりにくくなって説明のときに混乱しそうなのでデプロイしていません。
 
 現段階ではデフォルトの`stage`は`prod`という扱いでGitHub Actionsでも`prod`のみに`terraform apply`しています。
 
@@ -183,9 +183,9 @@ Terraformで `site_domain`, `public_alb_domain `, `stage` の変数を変更す�
 
 アプリケーションのアップグレードなどが困難にならないようにEFSの領域に保存するのみとしました。
 
-静的なファイルの配信はCloudFrontからALBを経由したECSをオリジンとしてEFSから配信されることになります。
+静的ファイルの配信はCloudFrontからALBを経由したECSをオリジンとしてEFSから配信されることになります。
 
-CloudFrontからの配信といすることでオリジンとなるECSへのアクセスは抑えることができますので問題ありません。
+CloudFrontからの配信とすることでオリジンとなるECSへのアクセスは抑えることができますので問題ありません。
 
 ### IPアドレスベースでのアクセス制限の未実施
 
@@ -200,5 +200,3 @@ CloudFrontからの配信といすることでオリジンとなるECSへのア�
   * `aws ecs execute-command`にはAWSのクレデンシャルが必要
 * IPv6 でもデュアルスタックでサービスできているのでそれを犠牲にしないようにしました
   * IPv4 のアドレスで制限するためには IPv6 を無効にする必要があり、これはサービスの幅が狭まるためIPv4アドレスによる制限をやめました
-
-
