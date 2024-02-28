@@ -2,7 +2,7 @@
 
 ## 方針
 
-[参照アーキテクチャ](https://docs.aws.amazon.com/whitepapers/latest/best-practices-wordpress/reference-architecture.html)を再現してから、要件定義に合わせた修正をすることで成果物にすることを目指しました。
+[参照アーキテクチャ](https://docs.aws.amazon.com/whitepapers/latest/best-practices-wordpress/reference-architecture.html)を再現してから、課題に合わせた修正をすることで成果物にすることを目指しました。
 
 * コードで構成を管理できるようにTerraformによる記述
 
