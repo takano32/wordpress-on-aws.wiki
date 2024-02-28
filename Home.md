@@ -51,7 +51,7 @@ https://futurice.com/blog/terraform-recipe-wordpress-fargate
   * 同じ環境をふたつ構築したままにするのがコストもかかるので心配になりました
     * 開発環境ならではの差などが今回の課題にはなかったのであまり意義がないと感じています
   * コードが対応できていないわけではなく、開発環境を構築する場合は以下のような投入で構築可能です
-    * `terraform plan -var 'site_domain=dev.example.com' -var 'public_alb_domain=dev.example.com' -var 'stage=dev'`
+    * `terraform plan -var 'site_domain=dev.example.com' -var 'stage=dev'`
     * 開発環境を構築する場合は CI/CD で更新する環境もそちらに修正した方がよいです
   * 制限事項に追記します
 * [x] 記事の更新は顧客が行い、AWS環境の保守は貴方が行うこと
@@ -177,7 +177,7 @@ https://futurice.com/blog/terraform-recipe-wordpress-fargate
 
 ### 本番環境と開発環境
 
-Terraformで `site_domain`, `public_alb_domain `, `stage` の変数を変更すれば `dev`, `stg`, `prod`(, `dev2`) のように
+Terraformで `site_domain`, `stage` の変数を変更すれば `dev`, `stg`, `prod`(, `dev2`) のように
 複数の環境をデプロイできるコードになっています。
 
 開発環境を同じアカウントで作成すると環境が混在してわかりにくくなって説明のときに混乱しそうなのでデプロイしていません。
