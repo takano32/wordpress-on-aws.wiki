@@ -184,12 +184,6 @@ Terraformで `site_domain`, `stage` の変数を変更すれば `dev`, `stg`, `p
 
 現段階ではデフォルトの`stage`は`prod`という扱いでGitHub Actionsでも`prod`のみに`terraform apply`しています。
 
-AWSに開発環境を構築しなくても `./docker` のコンテナを `docker-compose.yaml` で起動すれば動作確認できます。
-
-`$ docker buildx build --platform linux/arm64 -t wordpress docker`
-
-`$ docker run --platform linux/arm64 -it wordpress /bin/bash`
-
 ### S3バケットはTerraformの状態保存のみに利用
 
 [参照アーキテクチャ](#参照アーキテクチャ)では静的なファイルについてCloudFrontオリジンをS3バケットに設定していますがS3を静的なファイルの保存先に指定するにはアプリケーションで大きな変更が必要となってしまいます。
