@@ -122,7 +122,8 @@ https://futurice.com/blog/terraform-recipe-wordpress-fargate
   * [x] ただし、EC2と比較して何が優れていて何に気をつけなければならないか明示する必要がある
   * Fargate/ECS と Docker を使っています
     * 仕組みが冗長性とスケールに対して柔軟です
-    * 常に破壊と生成が発生しているので明示的ではない状態保存で不具合が発生しにくいです
+    * 破壊と生成が発生しても動作することを確認済みです
+      * 明示的ではない状態保存や状態遷移で不具合が発生しにくいです
   * RDS は Serverless インスタンスです
     * Aurora Serverless v2 の利用でコストを削減しています
 
