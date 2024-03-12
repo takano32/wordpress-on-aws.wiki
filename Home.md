@@ -26,6 +26,8 @@
 
 https://docs.aws.amazon.com/whitepapers/latest/best-practices-wordpress/reference-architecture.html
 
+https://docs.aws.amazon.com/ja_jp/whitepapers/latest/best-practices-wordpress/reference-architecture.html
+
 
 
 ![wordpress-on-aws](https://github.com/takano32/wordpress-on-aws/assets/16088/a703be34-436e-494e-966a-811a4a6e8899)
