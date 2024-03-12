@@ -37,12 +37,7 @@ https://docs.aws.amazon.com/ja_jp/whitepapers/latest/best-practices-wordpress/re
 
 https://futurice.com/blog/terraform-recipe-wordpress-fargate
 
-
 https://docs.aws.amazon.com/ja_jp/AmazonECS/latest/developerguide/AWS_Fargate.html
-
-
-https://docs.aws.amazon.com/ja_jp/AmazonECS/latest/developerguide/platform-linux-fargate.html
-
 
 ![wordpress-on-fargate](https://github.com/takano32/wordpress-on-aws/assets/16088/d61a8d71-e789-431f-8a7e-7f094db58a9c)
 
