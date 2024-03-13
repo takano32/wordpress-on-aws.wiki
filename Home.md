@@ -219,3 +219,13 @@ CloudFrontからの配信とすることでオリジンとなるECSへのアク�
 単一のリージョンが不能になっても機能するように複数のリージョンでクラスタを組んでいます。
 
 具体的には RDS Aurora MySQL が複数のサーバレスインスタンスでクラスタを組んでいるためコストが増えています
+
+### キャパシティプロバイダは FARGATE
+
+Fargate Spot キャパシティプロバイダーは、Fargate の Windows コンテナではサポートされません。
+
+ARM64 アーキテクチャの Linux タスクでは、Fargate Spot キャパシティプロバイダーはサポートされません。Fargate Spot では、X86_64 アーキテクチャの Linux タスクのみサポートされます。
+
+https://docs.aws.amazon.com/ja_jp/AmazonECS/latest/developerguide/fargate-capacity-providers.html
+
+今回は Graviton3 のインスタンスを活用するために ARM64 を採用したのでキャパシティプロバイダは FARGATE SPOT に設定されていますが、起動するタスクは FARGATE によるものです。
